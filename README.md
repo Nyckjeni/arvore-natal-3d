@@ -1,10 +1,13 @@
+
+<div align="center">
+
 # Árvore de Natal 3D
 
-<p align="center">
-  <img src="assets/arvore-natal-3d.png" alt="Árvore de Natal 3D desenvolvida com Python" width="800">
-</p>
+**Uma experiência tridimensional desenvolvida com Python e Pygame.**
 
-Uma árvore de Natal animada em 3D, desenvolvida com Python e Pygame, explorando conceitos de computação gráfica, matemática aplicada e animação em tempo real.
+<img src="assets/arvore-natal-3d.png" alt="Árvore de Natal 3D" width="800">
+
+</div>
 
 ## Sobre o projeto
 
@@ -73,22 +76,36 @@ python main.py
 
 ## Controles
 
-| Tecla         | Ação                             |
-| ------------- | -------------------------------- |
-| Espaço        | Pausar ou continuar a animação   |
-| Seta direita  | Aumentar a velocidade de rotação |
+| Tecla | Ação |
+|---|---|
+| Espaço | Pausar ou continuar a animação |
+| Seta direita | Aumentar a velocidade de rotação |
 | Seta esquerda | Diminuir a velocidade de rotação |
-| R             | Restaurar a velocidade inicial   |
-| ESC           | Encerrar a aplicação             |
-
-## Objetivo de aprendizagem
-
-O desenvolvimento deste projeto proporcionou a aplicação prática de conceitos de programação, geometria tridimensional, transformações matemáticas e renderização gráfica.
-
-Além disso, permitiu explorar como a combinação entre lógica e criatividade pode transformar código em experiências visuais interativas.
+| R | Restaurar a velocidade inicial |
+| ESC | Encerrar a aplicação |
 
 ---
 
-**Desenvolvido por Nycolle Jenifer**
+## Sobre a desenvolvedora
 
-GitHub: [@Nyckjeni](https://github.com/Nyckjeni)   LinkedIn: www\.linkedin.com/in/nycolle-jenifer Instagram: nycktech\_\_&#x20;
+<div align="center">
+
+<img src="assets/foto-desenvolvedora.png" alt="Nycolle Jenifer, desenvolvedora" width="180">
+
+### Nycolle Jenifer
+
+Desenvolvedora de software e estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, desenvolvimento de soluções e experiências digitais.
+
+<br>
+
+<a href="https://github.com/Nyckjeni">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://www.linkedin.com/in/nycolle-jenifer/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://www.instagram.com/nycktech__/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
+
+</div>
